@@ -6,3 +6,4 @@ the first implementation of the data base to manage the application
 ![image](https://github.com/Botkraker/ElKhadema/assets/99585861/f837e030-47c0-49f7-9fa9-e79ee91c7633)
 <br>
 information of the user
+could add later cv and video and photo
